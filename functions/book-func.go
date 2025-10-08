@@ -120,24 +120,6 @@ func GenreByCount(list []models.Book) map[string]int {
 	return genrebyCount
 }
 
-// func ViewByBooks(list []models.Book) {
-// 	if len(list) == 0 {
-// 		fmt.Println("No books found.")
-// 		return
-// 	}
-
-// 	fmt.Printf("\n%-5s %-20s %-20s %-15s %-10s %-12s %-15s %-6s %-6s\n",
-// 		"ID", "Title", "Author", "Genre", "Stats", "Date", "Reading Status", "Rating", "Pages")
-// 	fmt.Println("----------------------------------------------------------------------------------------------------------------------------")
-
-// 	for _, b := range list {
-// 		fmt.Printf("%-5d %-20s %-20s %-15s %-10d %-12s %-15s %-6.1f %-6d\n",
-// 			b.ID, b.Title, b.Author, b.Genre, b.Statistics, b.Date, b.ReadingStatus, b.Rating, b.Pages)
-// 	}
-
-// 	fmt.Println("----------------------------------------------------------------------------------------------------------------------------")
-// }
-
 func FilterBy(list []models.Book, field, value string) []models.Book {
 
 	var filterby []models.Book
